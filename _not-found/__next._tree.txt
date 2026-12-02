@@ -2,4 +2,4 @@
 :HL["/snowmates/_next/static/css/08dca49969e551cb.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"W8zcDvcH7IYfibuNTdz1V","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QOiiuk66GJlviL9G4tNwX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

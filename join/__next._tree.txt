@@ -1,6 +1,6 @@
 :HL["/snowmates/_next/static/css/6e0ac71e732f4066.css","style"]
 :HL["/snowmates/_next/static/css/08dca49969e551cb.css","style"]
-:HL["/snowmates/_next/static/css/744453ed25560f31.css","style"]
+:HL["/snowmates/_next/static/css/a8d437cf387630c2.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"join","h":96,"c":"$Q2"}]]
-0:{"b":"4VYr2Vh23dBMOZx6OsXbB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"W8zcDvcH7IYfibuNTdz1V","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

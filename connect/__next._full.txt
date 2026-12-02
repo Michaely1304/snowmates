@@ -2,18 +2,18 @@
 2:I[7294,[],""]
 3:I[628,[],""]
 4:"static/chunks/907-91c350222d6e95d9.js"
-5:"static/chunks/375-fa6ca4b65964b73e.js"
+5:"static/chunks/375-4c0eebe0368f58bd.js"
 6:"static/chunks/app/not-found-eead49228de67837.js"
 7:I[5581,["907","$4","375","$5","345","$6"],"default"]
 8:"static/chunks/0e547b12-1fcc7cf80ca3446d.js"
-9:"static/chunks/86-c689dc3b99e99281.js"
-a:"static/chunks/862-839cacd59f622961.js"
-b:"static/chunks/app/layout-5e74d4778faf0525.js"
-c:I[9923,["575","$8","86","$9","375","$5","862","$a","177","$b"],"AgentFooter"]
+9:"static/chunks/86-cf3d28dd4977fbac.js"
+a:"static/chunks/536-b5590afb76600d90.js"
+b:"static/chunks/app/layout-3bf9f30e9be25455.js"
+c:I[9923,["575","$8","86","$9","375","$5","536","$a","177","$b"],"AgentFooter"]
 10:"static/chunks/439-7178463cfb11666f.js"
-11:"static/chunks/943-eab58215ec9cbe5d.js"
-12:"static/chunks/app/connect/page-7352cade643859e6.js"
-13:I[1943,["575","$8","86","$9","375","$5","862","$a","439","$10","943","$11","951","$12"],"AgentConnect"]
+11:"static/chunks/943-d0290d172eb88e9e.js"
+12:"static/chunks/app/connect/page-a04931e33f0b7525.js"
+13:I[1943,["575","$8","86","$9","375","$5","536","$a","439","$10","943","$11","951","$12"],"AgentConnect"]
 14:I[3047,[],"OutletBoundary"]
 15:"$Sreact.suspense"
 17:"ViewportBoundary"
@@ -23,11 +23,11 @@ c:I[9923,["575","$8","86","$9","375","$5","862","$a","177","$b"],"AgentFooter"]
 1d:I[838,[],"default",1]
 :HL["/snowmates/_next/static/css/6e0ac71e732f4066.css","style"]
 :HL["/snowmates/_next/static/css/08dca49969e551cb.css","style"]
-:HL["/snowmates/_next/static/css/744453ed25560f31.css","style"]
+:HL["/snowmates/_next/static/css/a8d437cf387630c2.css","style"]
 e:X
-f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L13",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/snowmates/_next/static/css/744453ed25560f31.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L13",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/snowmates/_next/static/css/a8d437cf387630c2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 d:[["children",{"s":"connect","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
-0:{"P":null,"c":["","connect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/snowmates/_next/static/css/6e0ac71e732f4066.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/snowmates/_next/static/css/08dca49969e551cb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_172038","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"text/plain","href":"/snowmates/llms.txt","title":"Snowmates AI interaction guide"}],["$","link",null,{"rel":"describedby","type":"application/json","href":"/snowmates/.well-known/snowmates.json"}]]}],["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L7",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Lc",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"4VYr2Vh23dBMOZx6OsXbB"}
+0:{"P":null,"c":["","connect",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/snowmates/_next/static/css/6e0ac71e732f4066.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/snowmates/_next/static/css/08dca49969e551cb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_172038","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"text/plain","href":"/snowmates/llms.txt","title":"Snowmates AI interaction guide"}],["$","link",null,{"rel":"describedby","type":"application/json","href":"/snowmates/.well-known/snowmates.json"}]]}],["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L7",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Lc",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1d",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"W8zcDvcH7IYfibuNTdz1V"}
 e:C
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 1e:I[4390,[],"IconMark"]

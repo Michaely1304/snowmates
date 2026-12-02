@@ -2,18 +2,18 @@
 2:I[7294,[],""]
 3:I[628,[],""]
 4:"static/chunks/907-91c350222d6e95d9.js"
-5:"static/chunks/375-fa6ca4b65964b73e.js"
+5:"static/chunks/375-4c0eebe0368f58bd.js"
 6:"static/chunks/app/not-found-eead49228de67837.js"
 7:I[5581,["907","$4","375","$5","345","$6"],"default"]
 8:"static/chunks/0e547b12-1fcc7cf80ca3446d.js"
-9:"static/chunks/86-c689dc3b99e99281.js"
-a:"static/chunks/862-839cacd59f622961.js"
-b:"static/chunks/app/layout-5e74d4778faf0525.js"
-c:I[9923,["575","$8","86","$9","375","$5","862","$a","177","$b"],"AgentFooter"]
+9:"static/chunks/86-cf3d28dd4977fbac.js"
+a:"static/chunks/536-b5590afb76600d90.js"
+b:"static/chunks/app/layout-3bf9f30e9be25455.js"
+c:I[9923,["575","$8","86","$9","375","$5","536","$a","177","$b"],"AgentFooter"]
 13:"static/chunks/439-7178463cfb11666f.js"
-14:"static/chunks/943-eab58215ec9cbe5d.js"
-15:"static/chunks/app/connect/page-7352cade643859e6.js"
-16:I[1943,["575","$8","86","$9","375","$5","862","$a","439","$13","943","$14","951","$15"],"AgentConnect"]
+14:"static/chunks/943-d0290d172eb88e9e.js"
+15:"static/chunks/app/connect/page-a04931e33f0b7525.js"
+16:I[1943,["575","$8","86","$9","375","$5","536","$a","439","$13","943","$14","951","$15"],"AgentConnect"]
 17:I[3047,[],"OutletBoundary"]
 18:"$Sreact.suspense"
 1b:"ViewportBoundary"
@@ -23,13 +23,13 @@ c:I[9923,["575","$8","86","$9","375","$5","862","$a","177","$b"],"AgentFooter"]
 1f:I[4390,[],"IconMark"]
 :HL["/snowmates/_next/static/css/6e0ac71e732f4066.css","style"]
 :HL["/snowmates/_next/static/css/08dca49969e551cb.css","style"]
-:HL["/snowmates/_next/static/css/744453ed25560f31.css","style"]
+:HL["/snowmates/_next/static/css/a8d437cf387630c2.css","style"]
 e:X
 11:X
 11:C
-12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L16",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/snowmates/_next/static/css/744453ed25560f31.css","precedence":"next"}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L16",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/snowmates/_next/static/css/a8d437cf387630c2.css","precedence":"next"}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$e"}}]]
 f:[["children",{"s":"connect","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/snowmates/_next/static/css/6e0ac71e732f4066.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/snowmates/_next/static/css/08dca49969e551cb.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_172038","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"text/plain","href":"/snowmates/llms.txt","title":"Snowmates AI interaction guide"}],["$","link",null,{"rel":"describedby","type":"application/json","href":"/snowmates/.well-known/snowmates.json"}]]}],["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","$L7",null,{}],[]]}],["$","$Lc",null,{}]]}]]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Snowmates · 连接 AI"}],["$","meta","1",{"name":"description","content":"和同行的朋友一起安排滑雪旅行，查看航班、接送和住宿，分摊共同费用。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/snowmates/favicon.svg"}],["$","$L1f","4",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$e"}},"a":"$@21","u":"$@22","b":"4VYr2Vh23dBMOZx6OsXbB"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/snowmates/_next/static/css/6e0ac71e732f4066.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/snowmates/_next/static/css/08dca49969e551cb.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_172038","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"text/plain","href":"/snowmates/llms.txt","title":"Snowmates AI interaction guide"}],["$","link",null,{"rel":"describedby","type":"application/json","href":"/snowmates/.well-known/snowmates.json"}]]}],["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","$L7",null,{}],[]]}],["$","$Lc",null,{}]]}]]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Snowmates · 连接 AI"}],["$","meta","1",{"name":"description","content":"和同行的朋友一起安排滑雪旅行，查看航班、接送和住宿，分摊共同费用。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/snowmates/favicon.svg"}],["$","$L1f","4",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$e"}},"a":"$@21","u":"$@22","b":"W8zcDvcH7IYfibuNTdz1V"}
 19:null
 e:300
 22:true
